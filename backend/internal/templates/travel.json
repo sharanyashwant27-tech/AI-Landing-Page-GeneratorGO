@@ -1,0 +1,135 @@
+{
+  "site": {
+    "title": "Wanderlust Travel",
+    "description": "Explore the world"
+  },
+  "navbar": {
+    "logo": "Wanderlust",
+    "links": [
+      {
+        "label": "Destinations",
+        "href": "#features"
+      },
+      {
+        "label": "Gallery",
+        "href": "#gallery"
+      },
+      {
+        "label": "Packages",
+        "href": "#pricing"
+      }
+    ],
+    "ctaText": "Plan Trip",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Discover Your Next Adventure",
+    "subheadline": "Curated trips, expert guides, and memories that last a lifetime.",
+    "buttonText": "Explore Destinations",
+    "buttonLink": "#features",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "globe",
+      "title": "50+ Destinations",
+      "description": "From beaches to mountains worldwide."
+    },
+    {
+      "icon": "shield",
+      "title": "Fully Insured",
+      "description": "Travel with peace of mind."
+    },
+    {
+      "icon": "star",
+      "title": "Expert Guides",
+      "description": "Local experts for authentic experiences."
+    }
+  ],
+  "gallery": {
+    "title": "Popular Destinations",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1506929562875-bb421b9cf7b0?w=600&q=80",
+        "alt": "Beach"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80",
+        "alt": "Mountains"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80",
+        "alt": "City"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "plan": "Weekend",
+      "price": "$499",
+      "features": [
+        "2 nights",
+        "Flights included",
+        "City tour"
+      ]
+    },
+    {
+      "plan": "Explorer",
+      "price": "$1,299",
+      "features": [
+        "7 nights",
+        "All inclusive",
+        "Guided tours"
+      ],
+      "highlighted": true
+    },
+    {
+      "plan": "Luxury",
+      "price": "$3,999",
+      "features": [
+        "14 nights",
+        "5-star hotels",
+        "Private guide"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Lisa & Tom",
+      "company": "Travelers",
+      "message": "Our honeymoon was absolutely perfect. Thank you!"
+    }
+  ],
+  "cta": {
+    "headline": "Start Planning Today",
+    "subheadline": "Free consultation with our travel experts.",
+    "buttonText": "Get a Quote",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 Wanderlust Travel.",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "travel",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "education",
+    "mode": "light",
+    "primaryColor": "#2563eb",
+    "secondaryColor": "#4f46e5",
+    "accentColor": "#f97316"
+  }
+}

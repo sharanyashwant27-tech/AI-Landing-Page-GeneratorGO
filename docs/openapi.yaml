@@ -1,0 +1,369 @@
+openapi: 3.0.3
+info:
+  title: Landing Page Generator API
+  description: |
+    REST API for the Landing Page Generator — create, validate, export, and generate
+    JSON-driven landing page projects with SQLite persistence.
+  version: 1.0.0
+  contact:
+    name: Landing Page Generator
+servers:
+  - url: http://localhost:8089/api
+    description: Local development
+tags:
+  - name: Health
+  - name: Projects
+  - name: Media
+  - name: Export
+  - name: Generation
+  - name: Validation
+  - name: Legacy
+
+paths:
+  /health:
+    get:
+      tags: [Health]
+      summary: Health check
+      operationId: getHealth
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+
+  /project:
+    get:
+      tags: [Projects]
+      summary: List projects or fetch one by id
+      operationId: listOrGetProjects
+      parameters:
+        - name: q
+          in: query
+          schema:
+            type: string
+          description: Search projects by name
+        - name: id
+          in: query
+          schema:
+            type: string
+            format: uuid
+          description: Fetch a single project by id
+      responses:
+        '200':
+          description: Project list or single project
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - type: array
+                    items:
+                      $ref: '#/components/schemas/Project'
+                  - $ref: '#/components/schemas/Project'
+        '404':
+          description: Project not found
+    post:
+      tags: [Projects]
+      summary: Create a project
+      operationId: createProject
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SaveProjectRequest'
+      responses:
+        '201':
+          description: Project created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Project'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /project/{id}:
+    put:
+      tags: [Projects]
+      summary: Update a project
+      operationId: updateProject
+      parameters:
+        - $ref: '#/components/parameters/ProjectId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UpdateProjectRequest'
+      responses:
+        '200':
+          description: Project updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Project'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '404':
+          description: Project not found
+    delete:
+      tags: [Projects]
+      summary: Delete a project
+      operationId: deleteProject
+      parameters:
+        - $ref: '#/components/parameters/ProjectId'
+      responses:
+        '200':
+          description: Project deleted
+        '404':
+          description: Project not found
+
+  /upload:
+    post:
+      tags: [Media]
+      summary: Upload an image
+      operationId: uploadImage
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [image]
+              properties:
+                image:
+                  type: string
+                  format: binary
+      responses:
+        '201':
+          description: Image uploaded
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UploadedImage'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /export:
+    post:
+      tags: [Export]
+      summary: Export landing page
+      operationId: exportProject
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ExportRequest'
+      responses:
+        '200':
+          description: Exported file
+          content:
+            application/json:
+              schema:
+                type: string
+            application/zip:
+              schema:
+                type: string
+                format: binary
+            text/html:
+              schema:
+                type: string
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /generate-json:
+    post:
+      tags: [Generation]
+      summary: Generate landing page JSON from description
+      operationId: generateJson
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GenerateRequest'
+      responses:
+        '200':
+          description: Generated configuration
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GenerateResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /validate:
+    post:
+      tags: [Validation]
+      summary: Validate landing page JSON
+      operationId: validateConfig
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ValidateRequest'
+      responses:
+        '200':
+          description: Configuration is valid
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidateSuccess'
+        '400':
+          description: Configuration is invalid
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidateFailure'
+
+components:
+  parameters:
+    ProjectId:
+      name: id
+      in: path
+      required: true
+      schema:
+        type: string
+        format: uuid
+
+  responses:
+    BadRequest:
+      description: Invalid request
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+
+  schemas:
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+
+    SaveProjectRequest:
+      type: object
+      required: [name, config]
+      properties:
+        name:
+          type: string
+        config:
+          type: string
+          description: Stringified landing page JSON
+
+    UpdateProjectRequest:
+      type: object
+      properties:
+        name:
+          type: string
+        config:
+          type: string
+
+    Project:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        config:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+
+    UploadedImage:
+      type: object
+      properties:
+        url:
+          type: string
+        filename:
+          type: string
+        content_type:
+          type: string
+        size:
+          type: integer
+
+    ExportRequest:
+      type: object
+      required: [format, config]
+      properties:
+        format:
+          type: string
+          enum: [json, html, zip]
+        config:
+          type: string
+        name:
+          type: string
+
+    GenerateRequest:
+      type: object
+      required: [description]
+      properties:
+        description:
+          type: string
+          example: Coffee shop in London
+
+    GenerateResponse:
+      type: object
+      properties:
+        config:
+          type: object
+        template_id:
+          type: string
+        brand:
+          type: string
+        location:
+          type: string
+        summary:
+          type: string
+        json:
+          type: string
+
+    ValidateRequest:
+      type: object
+      required: [config]
+      properties:
+        config:
+          type: string
+
+    ValidationError:
+      type: object
+      properties:
+        path:
+          type: string
+        message:
+          type: string
+
+    ValidateSuccess:
+      type: object
+      properties:
+        valid:
+          type: boolean
+          example: true
+        errors:
+          type: array
+          items:
+            $ref: '#/components/schemas/ValidationError'
+
+    ValidateFailure:
+      type: object
+      properties:
+        valid:
+          type: boolean
+          example: false
+        errors:
+          type: array
+          items:
+            $ref: '#/components/schemas/ValidationError'

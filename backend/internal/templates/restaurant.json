@@ -1,0 +1,148 @@
+{
+  "site": {
+    "title": "Bella Vista",
+    "description": "Fine dining experience"
+  },
+  "navbar": {
+    "logo": "Bella Vista",
+    "links": [
+      {
+        "label": "Menu",
+        "href": "#features"
+      },
+      {
+        "label": "Gallery",
+        "href": "#gallery"
+      },
+      {
+        "label": "Reserve",
+        "href": "#pricing"
+      }
+    ],
+    "ctaText": "Book a Table",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Authentic Italian Cuisine",
+    "subheadline": "Farm-to-table ingredients, handcrafted pasta, and an unforgettable atmosphere.",
+    "buttonText": "View Menu",
+    "buttonLink": "#features",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "star",
+      "title": "Chef Specials",
+      "description": "Seasonal dishes crafted by award-winning chefs."
+    },
+    {
+      "icon": "heart",
+      "title": "Private Events",
+      "description": "Host weddings, parties, and corporate dinners."
+    },
+    {
+      "icon": "globe",
+      "title": "Wine Selection",
+      "description": "Curated wines from Tuscany and beyond."
+    }
+  ],
+  "gallery": {
+    "title": "Our Restaurant",
+    "subtitle": "A glimpse of the Bella Vista experience.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80",
+        "alt": "Dining room"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80",
+        "alt": "Plated dish"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80",
+        "alt": "Wine bar"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "plan": "Lunch",
+      "price": "$25",
+      "features": [
+        "2 courses",
+        "Daily specials",
+        "Weekdays only"
+      ]
+    },
+    {
+      "plan": "Dinner",
+      "price": "$65",
+      "features": [
+        "3 courses",
+        "Wine pairing option",
+        "Reservations"
+      ],
+      "highlighted": true
+    },
+    {
+      "plan": "Tasting",
+      "price": "$120",
+      "features": [
+        "7-course menu",
+        "Chef table",
+        "Premium wines"
+      ]
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "question": "Do you take walk-ins?",
+        "answer": "Yes, but reservations are recommended on weekends."
+      },
+      {
+        "question": "Dietary restrictions?",
+        "answer": "We accommodate vegetarian, vegan, and gluten-free requests."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Elena Rossi",
+      "company": "Food Critic",
+      "message": "The best Italian dining in the city. Absolutely stunning."
+    }
+  ],
+  "cta": {
+    "headline": "Reserve Your Table",
+    "subheadline": "Join us for an evening of exceptional cuisine.",
+    "buttonText": "Book Now",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 Bella Vista Restaurant.",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "restaurant",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "restaurant",
+    "mode": "dark",
+    "primaryColor": "#dc2626",
+    "secondaryColor": "#ea580c",
+    "accentColor": "#fbbf24"
+  }
+}

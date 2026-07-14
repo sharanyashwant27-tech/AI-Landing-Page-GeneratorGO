@@ -1,0 +1,121 @@
+{
+  "site": {
+    "title": "HealthCare Plus",
+    "description": "Your health, our priority"
+  },
+  "navbar": {
+    "logo": "HealthCare Plus",
+    "links": [
+      {
+        "label": "Services",
+        "href": "#features"
+      },
+      {
+        "label": "Team",
+        "href": "#gallery"
+      },
+      {
+        "label": "Book",
+        "href": "#pricing"
+      }
+    ],
+    "ctaText": "Book Appointment",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Compassionate Care You Can Trust",
+    "subheadline": "Board-certified physicians, modern facilities, and patient-centered healthcare.",
+    "buttonText": "Schedule Visit",
+    "buttonLink": "#pricing",
+    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "shield",
+      "title": "Board Certified",
+      "description": "Experienced doctors across all specialties."
+    },
+    {
+      "icon": "heart",
+      "title": "Patient First",
+      "description": "Personalized treatment plans for every patient."
+    },
+    {
+      "icon": "bolt",
+      "title": "Same-Day Appointments",
+      "description": "Urgent care available when you need it."
+    }
+  ],
+  "pricing": [
+    {
+      "plan": "Check-up",
+      "price": "$150",
+      "features": [
+        "Annual physical",
+        "Lab work",
+        "Consultation"
+      ]
+    },
+    {
+      "plan": "Specialist",
+      "price": "$250",
+      "features": [
+        "Specialist visit",
+        "Imaging referral",
+        "Follow-up"
+      ],
+      "highlighted": true
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "question": "Do you accept insurance?",
+        "answer": "Yes. We accept most major insurance providers."
+      },
+      {
+        "question": "Telehealth available?",
+        "answer": "Yes. Virtual visits for follow-ups and consultations."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Dr. Sarah Williams",
+      "company": "Patient",
+      "message": "Professional, caring staff. Highly recommend."
+    }
+  ],
+  "cta": {
+    "headline": "Book Your Appointment",
+    "subheadline": "New patients welcome. Same-week availability.",
+    "buttonText": "Book Now",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 HealthCare Plus.",
+    "links": [
+      {
+        "label": "HIPAA",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "medical",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "medical",
+    "mode": "light",
+    "primaryColor": "#0d9488",
+    "secondaryColor": "#0891b2",
+    "accentColor": "#14b8a6"
+  }
+}

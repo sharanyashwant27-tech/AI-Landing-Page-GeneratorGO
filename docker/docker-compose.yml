@@ -1,0 +1,32 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: landing-page-generator:latest
+    container_name: landing-page-generator
+    ports:
+      - "8089:8089"
+    volumes:
+      - landing-data:/app/data
+      - landing-uploads:/app/uploads
+      - landing-exports:/app/exports
+    environment:
+      PORT: "8089"
+      DB_PATH: /app/data/landing_pages.db
+      STATIC_DIR: /app/static
+      UPLOAD_DIR: /app/uploads
+      EXPORT_DIR: /app/exports
+      GIN_MODE: release
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8089/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+
+volumes:
+  landing-data:
+  landing-uploads:
+  landing-exports:

@@ -1,0 +1,17 @@
+data/
+backend/data/
+backend/static/
+backend/uploads/
+backend/server
+backend/server.exe
+backend/server.exe~
+uploads/*
+!uploads/.gitkeep
+exports/*
+!exports/.gitkeep
+*.db
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.DS_Store
+Thumbs.db

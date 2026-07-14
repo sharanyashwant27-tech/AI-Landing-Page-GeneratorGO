@@ -1,0 +1,171 @@
+{
+  "site": {
+    "title": "LaunchPad",
+    "description": "Ship faster"
+  },
+  "navbar": {
+    "logo": "LaunchPad",
+    "links": [
+      {
+        "label": "Features",
+        "href": "#features"
+      },
+      {
+        "label": "Pricing",
+        "href": "#pricing"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      }
+    ],
+    "ctaText": "Start Free",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Launch Your Startup in Days, Not Months",
+    "subheadline": "The all-in-one platform to validate ideas, build landing pages, and acquire your first customers.",
+    "buttonText": "Get Started",
+    "buttonLink": "#pricing",
+    "image": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "rocket",
+      "title": "Fast Setup",
+      "description": "Go from idea to live page in under an hour."
+    },
+    {
+      "icon": "chart",
+      "title": "Growth Analytics",
+      "description": "Track conversions and optimize your funnel."
+    },
+    {
+      "icon": "bolt",
+      "title": "AI Assisted",
+      "description": "Generate copy and layouts with smart defaults."
+    }
+  ],
+  "statistics": {
+    "title": "Trusted by Founders",
+    "items": [
+      {
+        "value": "2K+",
+        "label": "Startups"
+      },
+      {
+        "value": "98%",
+        "label": "Satisfaction"
+      },
+      {
+        "value": "24h",
+        "label": "Avg. Launch Time"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Built with LaunchPad",
+    "subtitle": "Pages launched by early-stage teams.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+        "alt": "SaaS dashboard"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+        "alt": "Analytics"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "plan": "Free",
+      "price": "$0",
+      "features": [
+        "1 project",
+        "Basic analytics",
+        "Community support"
+      ]
+    },
+    {
+      "plan": "Growth",
+      "price": "$49",
+      "features": [
+        "Unlimited pages",
+        "A/B testing",
+        "Priority support"
+      ],
+      "highlighted": true
+    },
+    {
+      "plan": "Scale",
+      "price": "$149",
+      "features": [
+        "Team seats",
+        "Custom domain",
+        "Dedicated manager"
+      ]
+    }
+  ],
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "Do I need to code?",
+        "answer": "No. Edit JSON or use our visual builder tools."
+      },
+      {
+        "question": "Can I export?",
+        "answer": "Yes. Export HTML or host with our Docker stack."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Maya Chen",
+      "company": "NovaTech",
+      "message": "We launched our MVP landing page in one afternoon."
+    },
+    {
+      "name": "James Park",
+      "company": "BuildFlow",
+      "message": "Perfect for iterating before we hired a designer."
+    }
+  ],
+  "cta": {
+    "headline": "Ready to Launch?",
+    "subheadline": "Join thousands of founders shipping faster.",
+    "buttonText": "Start Building",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 LaunchPad. All rights reserved.",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "#"
+      },
+      {
+        "label": "Terms",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "startup",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "startup",
+    "mode": "dark",
+    "primaryColor": "#8b5cf6",
+    "secondaryColor": "#6366f1",
+    "accentColor": "#22d3ee"
+  }
+}

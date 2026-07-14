@@ -1,0 +1,138 @@
+{
+  "site": {
+    "title": "Bright Future Academy",
+    "description": "Excellence in education"
+  },
+  "navbar": {
+    "logo": "Bright Future",
+    "links": [
+      {
+        "label": "Programs",
+        "href": "#features"
+      },
+      {
+        "label": "Campus",
+        "href": "#gallery"
+      },
+      {
+        "label": "Enroll",
+        "href": "#pricing"
+      }
+    ],
+    "ctaText": "Apply Now",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Nurturing Tomorrow's Leaders",
+    "subheadline": "K-12 education with STEM focus, arts, and character development.",
+    "buttonText": "Schedule Tour",
+    "buttonLink": "#pricing",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "star",
+      "title": "STEM Programs",
+      "description": "Robotics, coding, and science labs."
+    },
+    {
+      "icon": "heart",
+      "title": "Small Classes",
+      "description": "12:1 student-teacher ratio."
+    },
+    {
+      "icon": "globe",
+      "title": "Global Exchange",
+      "description": "International partner schools."
+    }
+  ],
+  "statistics": {
+    "title": "By the Numbers",
+    "items": [
+      {
+        "value": "98%",
+        "label": "College Acceptance"
+      },
+      {
+        "value": "1:12",
+        "label": "Student Ratio"
+      },
+      {
+        "value": "25+",
+        "label": "AP Courses"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "plan": "Elementary",
+      "price": "$8,500/yr",
+      "features": [
+        "K-5",
+        "After-school care",
+        "Lunch included"
+      ]
+    },
+    {
+      "plan": "Middle & High",
+      "price": "$12,000/yr",
+      "features": [
+        "6-12",
+        "AP courses",
+        "College prep"
+      ],
+      "highlighted": true
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "question": "Financial aid?",
+        "answer": "Yes. Need-based scholarships available."
+      },
+      {
+        "question": "Open enrollment?",
+        "answer": "Rolling admissions. Tours available year-round."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "The Martinez Family",
+      "company": "Parents",
+      "message": "Our kids thrive here. Worth every penny."
+    }
+  ],
+  "cta": {
+    "headline": "Enroll for Fall 2026",
+    "subheadline": "Limited spots available. Schedule a campus tour.",
+    "buttonText": "Apply Today",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 Bright Future Academy.",
+    "links": [
+      {
+        "label": "Admissions",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "school",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "education",
+    "mode": "light",
+    "primaryColor": "#2563eb",
+    "secondaryColor": "#4f46e5",
+    "accentColor": "#f97316"
+  }
+}

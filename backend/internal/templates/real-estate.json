@@ -1,0 +1,126 @@
+{
+  "site": {
+    "title": "Premier Properties",
+    "description": "Find your dream home"
+  },
+  "navbar": {
+    "logo": "Premier Properties",
+    "links": [
+      {
+        "label": "Listings",
+        "href": "#features"
+      },
+      {
+        "label": "Gallery",
+        "href": "#gallery"
+      },
+      {
+        "label": "Contact",
+        "href": "#pricing"
+      }
+    ],
+    "ctaText": "View Listings",
+    "ctaLink": "#gallery"
+  },
+  "hero": {
+    "headline": "Your Dream Home Awaits",
+    "subheadline": "Luxury homes, expert agents, and seamless buying experience.",
+    "buttonText": "Browse Homes",
+    "buttonLink": "#gallery",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "globe",
+      "title": "Prime Locations",
+      "description": "Properties in the best neighborhoods."
+    },
+    {
+      "icon": "shield",
+      "title": "Trusted Agents",
+      "description": "Licensed professionals with local expertise."
+    },
+    {
+      "icon": "chart",
+      "title": "Market Insights",
+      "description": "Data-driven pricing and investment advice."
+    }
+  ],
+  "gallery": {
+    "title": "Featured Listings",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80",
+        "alt": "Modern home"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
+        "alt": "Luxury villa"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80",
+        "alt": "Penthouse"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "plan": "Buyer",
+      "price": "2.5%",
+      "features": [
+        "Full search",
+        "Negotiation",
+        "Closing support"
+      ]
+    },
+    {
+      "plan": "Seller",
+      "price": "3%",
+      "features": [
+        "Marketing",
+        "Staging advice",
+        "Open houses"
+      ],
+      "highlighted": true
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Robert & Jane",
+      "company": "Homeowners",
+      "message": "Sold our home in 2 weeks above asking price."
+    }
+  ],
+  "cta": {
+    "headline": "Ready to Buy or Sell?",
+    "subheadline": "Free home valuation. No obligation.",
+    "buttonText": "Get Valuation",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 Premier Properties.",
+    "links": [
+      {
+        "label": "MLS",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "real-estate",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "real-estate",
+    "mode": "light",
+    "primaryColor": "#059669",
+    "secondaryColor": "#0d9488",
+    "accentColor": "#d97706"
+  }
+}

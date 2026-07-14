@@ -1,0 +1,132 @@
+{
+  "site": {
+    "title": "Hope Foundation",
+    "description": "Making a difference"
+  },
+  "navbar": {
+    "logo": "Hope Foundation",
+    "links": [
+      {
+        "label": "Our Work",
+        "href": "#features"
+      },
+      {
+        "label": "Impact",
+        "href": "#gallery"
+      },
+      {
+        "label": "Donate",
+        "href": "#pricing"
+      }
+    ],
+    "ctaText": "Donate Now",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Together We Can Change Lives",
+    "subheadline": "Providing education, clean water, and healthcare to communities in need.",
+    "buttonText": "Support Our Mission",
+    "buttonLink": "#pricing",
+    "image": "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "heart",
+      "title": "Education",
+      "description": "Schools and scholarships for 10,000+ children."
+    },
+    {
+      "icon": "globe",
+      "title": "Clean Water",
+      "description": "Wells and filtration in 50 villages."
+    },
+    {
+      "icon": "shield",
+      "title": "Healthcare",
+      "description": "Mobile clinics and vaccination programs."
+    }
+  ],
+  "statistics": {
+    "title": "Our Impact",
+    "items": [
+      {
+        "value": "50K+",
+        "label": "Lives Touched"
+      },
+      {
+        "value": "120",
+        "label": "Projects"
+      },
+      {
+        "value": "15",
+        "label": "Countries"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "plan": "Supporter",
+      "price": "$25/mo",
+      "features": [
+        "Monthly newsletter",
+        "Impact reports"
+      ]
+    },
+    {
+      "plan": "Champion",
+      "price": "$100/mo",
+      "features": [
+        "Named recognition",
+        "Annual gala invite"
+      ],
+      "highlighted": true
+    },
+    {
+      "plan": "Partner",
+      "price": "Custom",
+      "features": [
+        "Corporate matching",
+        "Volunteer days"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Maria Santos",
+      "company": "Beneficiary",
+      "message": "The school changed my daughter's future forever."
+    }
+  ],
+  "cta": {
+    "headline": "Every Dollar Counts",
+    "subheadline": "100% of donations go directly to programs.",
+    "buttonText": "Donate Today",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 Hope Foundation. 501(c)(3)",
+    "links": [
+      {
+        "label": "Annual Report",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "ngo",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "corporate",
+    "mode": "light",
+    "primaryColor": "#1e40af",
+    "secondaryColor": "#1e3a8a",
+    "accentColor": "#3b82f6"
+  }
+}

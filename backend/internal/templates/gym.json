@@ -1,0 +1,147 @@
+{
+  "site": {
+    "title": "Iron Forge Gym",
+    "description": "Transform your body"
+  },
+  "navbar": {
+    "logo": "Iron Forge",
+    "links": [
+      {
+        "label": "Programs",
+        "href": "#features"
+      },
+      {
+        "label": "Pricing",
+        "href": "#pricing"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      }
+    ],
+    "ctaText": "Free Trial",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Unleash Your Potential",
+    "subheadline": "State-of-the-art equipment, expert trainers, and a community that pushes you forward.",
+    "buttonText": "Start Free Trial",
+    "buttonLink": "#pricing",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "bolt",
+      "title": "24/7 Access",
+      "description": "Train on your schedule, any time of day."
+    },
+    {
+      "icon": "shield",
+      "title": "Expert Trainers",
+      "description": "Certified coaches for every fitness level."
+    },
+    {
+      "icon": "chart",
+      "title": "Progress Tracking",
+      "description": "App-based workouts and body metrics."
+    }
+  ],
+  "statistics": {
+    "title": "Results That Speak",
+    "items": [
+      {
+        "value": "5K+",
+        "label": "Members"
+      },
+      {
+        "value": "50+",
+        "label": "Classes/Week"
+      },
+      {
+        "value": "15",
+        "label": "Expert Trainers"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "plan": "Basic",
+      "price": "$29/mo",
+      "features": [
+        "Gym access",
+        "Locker room",
+        "Free WiFi"
+      ]
+    },
+    {
+      "plan": "Pro",
+      "price": "$59/mo",
+      "features": [
+        "All classes",
+        "Personal training session",
+        "Sauna"
+      ],
+      "highlighted": true
+    },
+    {
+      "plan": "Elite",
+      "price": "$99/mo",
+      "features": [
+        "Unlimited PT",
+        "Nutrition plan",
+        "Priority booking"
+      ]
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "question": "Is there a contract?",
+        "answer": "Month-to-month. Cancel anytime with 30 days notice."
+      },
+      {
+        "question": "Beginner friendly?",
+        "answer": "Absolutely. Free orientation for all new members."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Marcus Johnson",
+      "company": "Member",
+      "message": "Lost 30 lbs in 6 months. Best decision I ever made."
+    }
+  ],
+  "cta": {
+    "headline": "Start Your Transformation",
+    "subheadline": "7-day free trial. No credit card required.",
+    "buttonText": "Claim Free Trial",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 Iron Forge Gym.",
+    "links": [
+      {
+        "label": "Hours",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "gym",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "agency",
+    "mode": "dark",
+    "primaryColor": "#f43f5e",
+    "secondaryColor": "#ec4899",
+    "accentColor": "#fbbf24"
+  }
+}

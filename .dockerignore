@@ -1,0 +1,29 @@
+# Dependencies
+frontend/node_modules
+backend/data
+
+# Build outputs
+frontend/dist
+backend/static
+backend/server
+backend/server.exe
+**/*.exe
+
+# Local runtime data
+uploads/*
+exports/*
+!uploads/.gitkeep
+!exports/.gitkeep
+
+# Git & IDE
+.git
+.gitignore
+.cursor
+.vscode
+**/.DS_Store
+
+# Tests & docs (not needed in image)
+frontend/src/**/*.test.ts
+frontend/src/**/*.test.tsx
+**/*_test.go
+agent-transcripts

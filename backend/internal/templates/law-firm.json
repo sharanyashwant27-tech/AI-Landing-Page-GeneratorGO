@@ -1,0 +1,121 @@
+{
+  "site": {
+    "title": "Sterling & Associates",
+    "description": "Trusted legal counsel"
+  },
+  "navbar": {
+    "logo": "Sterling & Associates",
+    "links": [
+      {
+        "label": "Practice Areas",
+        "href": "#features"
+      },
+      {
+        "label": "Team",
+        "href": "#gallery"
+      },
+      {
+        "label": "Consultation",
+        "href": "#pricing"
+      }
+    ],
+    "ctaText": "Free Consultation",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Experienced Legal Representation",
+    "subheadline": "Over 30 years serving businesses and individuals with integrity and results.",
+    "buttonText": "Schedule Consultation",
+    "buttonLink": "#pricing",
+    "image": "https://images.unsplash.com/photo-1589829545855-d49d2a4d8b0e?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "shield",
+      "title": "Corporate Law",
+      "description": "M&A, contracts, and compliance."
+    },
+    {
+      "icon": "star",
+      "title": "Litigation",
+      "description": "Trial-tested attorneys in state and federal courts."
+    },
+    {
+      "icon": "heart",
+      "title": "Family Law",
+      "description": "Divorce, custody, and estate planning."
+    }
+  ],
+  "pricing": [
+    {
+      "plan": "Consultation",
+      "price": "Free",
+      "features": [
+        "30-minute call",
+        "Case evaluation",
+        "No obligation"
+      ]
+    },
+    {
+      "plan": "Retainer",
+      "price": "From $2,500",
+      "features": [
+        "Document review",
+        "Negotiation",
+        "Court representation"
+      ],
+      "highlighted": true
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "question": "How are fees structured?",
+        "answer": "Hourly, flat fee, or contingency depending on case type."
+      },
+      {
+        "question": "Confidentiality?",
+        "answer": "All consultations protected by attorney-client privilege."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "David Chen",
+      "company": "CEO, TechCorp",
+      "message": "Sterling handled our acquisition flawlessly."
+    }
+  ],
+  "cta": {
+    "headline": "Get Legal Advice Today",
+    "subheadline": "Free initial consultation. Available 24/7 for emergencies.",
+    "buttonText": "Book Consultation",
+    "buttonLink": "#pricing"
+  },
+  "footer": {
+    "copyright": "© 2026 Sterling & Associates. Attorney Advertising.",
+    "links": [
+      {
+        "label": "Disclaimer",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "law-firm",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "corporate",
+    "mode": "light",
+    "primaryColor": "#1e40af",
+    "secondaryColor": "#1e3a8a",
+    "accentColor": "#3b82f6"
+  }
+}

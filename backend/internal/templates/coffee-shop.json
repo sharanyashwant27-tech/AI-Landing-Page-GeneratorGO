@@ -1,0 +1,128 @@
+{
+  "site": {
+    "title": "Roast & Co.",
+    "description": "Artisan coffee"
+  },
+  "navbar": {
+    "logo": "Roast & Co.",
+    "links": [
+      {
+        "label": "Our Coffee",
+        "href": "#features"
+      },
+      {
+        "label": "Gallery",
+        "href": "#gallery"
+      },
+      {
+        "label": "Visit",
+        "href": "#pricing"
+      }
+    ],
+    "ctaText": "Order Online",
+    "ctaLink": "#pricing"
+  },
+  "hero": {
+    "headline": "Craft Coffee, Crafted Daily",
+    "subheadline": "Single-origin beans, expertly roasted and brewed to perfection.",
+    "buttonText": "Explore Menu",
+    "buttonLink": "#features",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80"
+  },
+  "features": [
+    {
+      "icon": "globe",
+      "title": "Single Origin",
+      "description": "Beans sourced from ethical farms worldwide."
+    },
+    {
+      "icon": "heart",
+      "title": "Fresh Roasted",
+      "description": "Roasted in-house every week for peak flavor."
+    },
+    {
+      "icon": "star",
+      "title": "Barista Craft",
+      "description": "Latte art and pour-over by trained baristas."
+    }
+  ],
+  "gallery": {
+    "title": "Our Space",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1501339847302-ac716a81a7f0?w=600&q=80",
+        "alt": "Coffee shop interior"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80",
+        "alt": "Latte art"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "plan": "Espresso",
+      "price": "$3",
+      "features": [
+        "Single shot",
+        "Double shot +$1"
+      ]
+    },
+    {
+      "plan": "Specialty",
+      "price": "$5",
+      "features": [
+        "Latte, cappuccino",
+        "Oat milk available"
+      ],
+      "highlighted": true
+    },
+    {
+      "plan": "Pastries",
+      "price": "$4",
+      "features": [
+        "Fresh daily",
+        "Vegan options"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Alex Kim",
+      "company": "Regular",
+      "message": "Best cortado in town. My daily ritual."
+    }
+  ],
+  "cta": {
+    "headline": "Visit Us Today",
+    "subheadline": "Open 7am–7pm. Free WiFi for remote workers.",
+    "buttonText": "Get Directions",
+    "buttonLink": "#"
+  },
+  "footer": {
+    "copyright": "© 2026 Roast & Co.",
+    "links": [
+      {
+        "label": "Instagram",
+        "href": "#"
+      }
+    ]
+  },
+  "template": "coffee-shop",
+  "sectionOrder": [
+    "hero",
+    "features",
+    "gallery",
+    "pricing",
+    "faq",
+    "testimonials",
+    "footer"
+  ],
+  "theme": {
+    "preset": "restaurant",
+    "mode": "dark",
+    "primaryColor": "#dc2626",
+    "secondaryColor": "#ea580c",
+    "accentColor": "#fbbf24"
+  }
+}
